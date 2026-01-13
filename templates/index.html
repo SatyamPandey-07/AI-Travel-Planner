@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI Travel Planner - Budget-friendly travel planning for students">
+    <meta name="author" content="Dibyasmita Mohapatra">
+    <title>AI Travel Planner | Budget-Friendly Travel Planning</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌍 AI Travel Planner</h1>
+            <p class="subtitle">Budget-Friendly Travel Planning for Students</p>
+            <p class="author">Developed by Dibyasmita Mohapatra</p>
+        </header>
+
+        <main>
+            <!-- Error/Success Messages -->
+            {% if error_message %}
+            <div class="alert alert-error">
+                ⚠️ {{ error_message }}
+            </div>
+            {% endif %}
+
+            <!-- Planning Form -->
+            <div class="form-card">
+                <form method="POST" action="/">
+                    <div class="form-group">
+                        <label for="budget">💰 Your Budget (₹):</label>
+                        <input 
+                            type="number" 
+                            id="budget"
+                            name="budget" 
+                            placeholder="Enter your budget in rupees"
+                            min="1000"
+                            max="1000000"
+                            required
+                        >
+                        <small style="color: #64748b; display: block; margin-top: 5px;">
+                            Minimum: ₹1,000 | Maximum: ₹10,00,000
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="interest">🎯 Your Interest:</label>
+                        <select id="interest" name="interest" required>
+                            <option value="">-- Select Your Interest --</option>
+                            <option value="Nature">🌿 Nature & Wildlife</option>
+                            <option value="Technology">💻 Technology & Innovation</option>
+                            <option value="Adventure">🏔️ Adventure & Trekking</option>
+                            <option value="Beach">🏖️ Beach & Coastal</option>
+                            <option value="Historical">🏛️ Historical & Heritage</option>
+                            <option value="Culture">🎭 Culture & Spiritual</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        ✈️ Plan My Dream Trip
+                    </button>
+                </form>
+            </div>
+
+            <!-- Travel Plan Result -->
+            {% if plan %}
+            <div class="result-card">
+                <h2>
+                    <span class="icon">📍</span>
+                    Recommended Destination: {{ plan.destination }}
+                </h2>
+                
+                <div class="cost">
+                    💵 Estimated Cost: ₹{{ plan.cost }}
+                </div>
+
+                <h3>📅 Your Itinerary:</h3>
+                <ul class="itinerary-list">
+                    {% for day in plan.itinerary %}
+                        <li>{{ day }}</li>
+                    {% endfor %}
+                </ul>
+
+                <div style="margin-top: 25px; padding: 15px; background: rgba(255, 255, 255, 0.2); border-radius: 10px;">
+                    <strong>💡 Travel Tips:</strong>
+                    <ul style="margin-top: 10px; padding-left: 20px;">
+                        <li>Book tickets in advance for better deals</li>
+                        <li>Check weather conditions before traveling</li>
+                        <li>Carry valid ID proof and student ID for discounts</li>
+                        <li>Keep emergency contacts handy</li>
+                    </ul>
+                </div>
+            </div>
+            {% endif %}
+        </main>
+
+        <footer>
+            <p>&copy; 2026 AI Travel Planner | Developed by <strong>Dibyasmita Mohapatra</strong></p>
+            <p style="margin-top: 5px; font-size: 0.85rem;">
+                Making travel planning easy and affordable for students 🎓
+            </p>
+        </footer>
+    </div>
+</body>
+</html>

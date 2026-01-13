@@ -1,0 +1,152 @@
+[
+  {
+    "destination": "Puri - Konark",
+    "interest": "Nature",
+    "cost": 6000,
+    "itinerary": [
+      "Day 1: Puri Beach & Jagannath Temple",
+      "Day 2: Konark Sun Temple",
+      "Day 3: Chilika Lake"
+    ]
+  },
+  {
+    "destination": "Bangalore",
+    "interest": "Technology",
+    "cost": 7000,
+    "itinerary": [
+      "Day 1: Lalbagh Garden",
+      "Day 2: Tech Parks",
+      "Day 3: Nandi Hills"
+    ]
+  },
+  {
+    "destination": "Goa Beaches",
+    "interest": "Beach",
+    "cost": 8000,
+    "itinerary": [
+      "Day 1: Calangute & Baga Beach",
+      "Day 2: Anjuna Flea Market & Water Sports",
+      "Day 3: Fort Aguada & Sunset Cruise"
+    ]
+  },
+  {
+    "destination": "Manali Adventure",
+    "interest": "Adventure",
+    "cost": 12000,
+    "itinerary": [
+      "Day 1: Solang Valley - Paragliding & Zorbing",
+      "Day 2: Rohtang Pass Trek",
+      "Day 3: River Rafting in Beas"
+    ]
+  },
+  {
+    "destination": "Jaipur Heritage",
+    "interest": "Historical",
+    "cost": 9000,
+    "itinerary": [
+      "Day 1: Amber Fort & City Palace",
+      "Day 2: Hawa Mahal & Jantar Mantar",
+      "Day 3: Nahargarh Fort & Local Markets"
+    ]
+  },
+  {
+    "destination": "Rishikesh Spiritual",
+    "interest": "Nature",
+    "cost": 5000,
+    "itinerary": [
+      "Day 1: Lakshman Jhula & Ganga Aarti",
+      "Day 2: Beatles Ashram & Meditation",
+      "Day 3: Yoga Session & Nature Walk"
+    ]
+  },
+  {
+    "destination": "Hyderabad Tech Hub",
+    "interest": "Technology",
+    "cost": 6500,
+    "itinerary": [
+      "Day 1: HITEC City & Cyber Towers",
+      "Day 2: Ramoji Film City",
+      "Day 3: Charminar & Local Cuisine"
+    ]
+  },
+  {
+    "destination": "Andaman Islands",
+    "interest": "Beach",
+    "cost": 18000,
+    "itinerary": [
+      "Day 1: Cellular Jail & Corbyn's Cove Beach",
+      "Day 2: Havelock Island - Radhanagar Beach",
+      "Day 3: Scuba Diving & Snorkeling"
+    ]
+  },
+  {
+    "destination": "Leh-Ladakh",
+    "interest": "Adventure",
+    "cost": 20000,
+    "itinerary": [
+      "Day 1: Leh Palace & Shanti Stupa",
+      "Day 2: Nubra Valley via Khardung La Pass",
+      "Day 3: Pangong Lake Excursion"
+    ]
+  },
+  {
+    "destination": "Mysore Palace City",
+    "interest": "Culture",
+    "cost": 7500,
+    "itinerary": [
+      "Day 1: Mysore Palace & Chamundi Hills",
+      "Day 2: Brindavan Gardens & KRS Dam",
+      "Day 3: Somnathpur Temple & Silk Factory"
+    ]
+  },
+  {
+    "destination": "Udaipur Romance",
+    "interest": "Historical",
+    "cost": 10000,
+    "itinerary": [
+      "Day 1: City Palace & Lake Pichola Boat Ride",
+      "Day 2: Jag Mandir & Fateh Sagar Lake",
+      "Day 3: Monsoon Palace & Local Handicrafts"
+    ]
+  },
+  {
+    "destination": "Coorg Coffee Land",
+    "interest": "Nature",
+    "cost": 8500,
+    "itinerary": [
+      "Day 1: Abbey Falls & Coffee Plantation Tour",
+      "Day 2: Raja's Seat & Madikeri Fort",
+      "Day 3: Dubare Elephant Camp & Trekking"
+    ]
+  },
+  {
+    "destination": "Varanasi Spiritual",
+    "interest": "Culture",
+    "cost": 6000,
+    "itinerary": [
+      "Day 1: Ganga Aarti & Boat Ride",
+      "Day 2: Kashi Vishwanath Temple & Sarnath",
+      "Day 3: Ghats Walk & Local Silk Shopping"
+    ]
+  },
+  {
+    "destination": "Pune Tech & History",
+    "interest": "Technology",
+    "cost": 5500,
+    "itinerary": [
+      "Day 1: Rajiv Gandhi IT Park & Hinjewadi",
+      "Day 2: Shaniwar Wada & Aga Khan Palace",
+      "Day 3: Sinhagad Fort Trek"
+    ]
+  },
+  {
+    "destination": "Darjeeling Hills",
+    "interest": "Nature",
+    "cost": 9500,
+    "itinerary": [
+      "Day 1: Tiger Hill Sunrise & Tea Garden",
+      "Day 2: Toy Train Ride & Peace Pagoda",
+      "Day 3: Himalayan Mountaineering Institute"
+    ]
+  }
+]
